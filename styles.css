@@ -114,6 +114,26 @@ a:focus-visible {
   font-weight: 600;
 }
 
+.profile-links > span,
+.profile-links > a,
+.research-interests dt {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38em;
+}
+
+.inline-icon {
+  flex: none;
+  width: 1em;
+  height: 1em;
+  color: var(--accent);
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.65;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
 .about {
   max-width: 74ch;
   padding-block: 6px 34px;

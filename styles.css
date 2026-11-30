@@ -162,7 +162,6 @@ a:focus-visible {
 .research-note {
   max-width: 74ch;
   margin: 16px 0 0;
-  color: var(--muted);
 }
 
 .publication-note {
@@ -216,9 +215,18 @@ a:focus-visible {
 }
 
 .paper-links {
+  float: left;
   display: flex;
   flex-wrap: wrap;
-  gap: 14px;
+  align-items: center;
+  gap: 0 14px;
+  min-height: 30px;
+  max-width: 100%;
+  margin: 0 14px 0 0;
+}
+
+.paper-resources {
+  display: flow-root;
   margin-top: 5px;
 }
 
@@ -232,7 +240,6 @@ a:focus-visible {
 }
 
 .paper-summary {
-  margin-top: 7px;
   font-size: 0.92rem;
   line-height: 1.55;
 }
@@ -279,6 +286,7 @@ a:focus-visible {
 }
 
 .paper-summary p {
+  clear: both;
   max-width: 74ch;
   margin: 8px 0 0;
   padding: 8px 12px;
@@ -324,6 +332,15 @@ a:focus-visible {
 
   .publication-heading {
     gap: 14px;
+  }
+
+  .paper-links {
+    column-gap: 8px;
+    margin-right: 8px;
+  }
+
+  .paper-summary summary {
+    padding-inline: 7px;
   }
 
 }

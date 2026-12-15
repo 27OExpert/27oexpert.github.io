@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 160 160" fill="#f7fcff" stroke="#315b8a" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round">
+  <title>Star Destroyer</title>
+  <defs>
+    <g id="engine">
+      <path d="m0-6 8-2v16L0 6Z" fill="#7294ba"/>
+      <ellipse cx="8" rx="2.6" ry="8" fill="#b1efff" stroke-width="1.9"/>
+    </g>
+    <g id="tower">
+      <path d="M-4 10v-8h8v8Z" fill="#b4d0ed"/>
+      <circle r="5.5"/><path d="M-4 1h8M0-4v4" stroke-width="1.5" fill="none"/>
+    </g>
+  </defs>
+  <use href="#engine" x="141" y="73"/><use href="#engine" x="144" y="91"/><use href="#engine" x="146" y="109"/>
+  <path fill="#7396bd" d="m4 100 129-57 14 70-7 15L4 105Z"/>
+  <path d="M4 100 128 37l18 72-7 11Z"/>
+  <path fill="#bbd3ec" d="m4 100 109-23 33 32-7 11Z"/>
+  <path fill="#8aaacd" d="m138 120-1 8-20-5 1-6Z"/>
+  <g fill="none" stroke-width="1.8">
+    <path d="m33 86 11 6 6 14m15-36 7 3m-15 2 10 2m43-30 5 8m7-11 9 6M68 92l17 9 15 13m-15-16 18 6 8 10m-57-15 24 4 3 7"/>
+    <path d="m101 100 20 5 8 11m-61-33-26 9m91 3 7 16-6 8M27 99l38 4m27-10 35 7"/>
+  </g>
+  <path fill="#a2bedc" d="m45 89 58-31 20 2 10 32-5 11-62-8-21-2Z"/>
+  <path d="m45 89 58-31 20 2 10 32-67-2Z"/>
+  <path fill="#89abd1" d="m66 82 46-18 8 22-6 7-48-5Z"/>
+  <path d="m66 82 25-13 28-1 1 18Z"/>
+  <path d="m84 79 11-8h22l1 9Z" fill="#b4d0ed"/>
+  <path d="m101 68 1-19 10-3 5 24Z" fill="#7096bc"/>
+  <path d="m88 43 37-3-3 17-28 1Z" fill="#d5e8fa"/>
+  <path d="m91 48 31-2m-22 6 15-1" stroke-width="2.4" fill="none"/>
+  <use href="#tower" x="95" y="34"/><use href="#tower" x="118" y="32"/>
+  <path d="m106 41-1-15m-5 5 11-1" fill="none" stroke-width="2.6"/>
+  <path d="m55 90 32 3m7 2 10 1m6 1 9 1M61 109l55 10M31 106l15 2" fill="none" stroke-width="2.2"/>
+</svg>

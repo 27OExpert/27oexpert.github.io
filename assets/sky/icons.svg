@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 100" width="600" height="100" fill="#f7fcff" stroke="#315b8a" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round">
+  <style>
+    .panel {fill:#b4d0ed}
+    .shade {fill:#7096bc}
+    .dark {fill:#345e8d}
+    .line {fill:none; stroke-width:1.65}
+    .detail {fill:none; stroke-width:1.15}
+  </style>
+  <defs>
+    <g id="pod">
+      <circle r="7.1" class="panel"/><circle r="4.1"/><path d="M-3.5 0h7M0 0v4" class="line"/>
+    </g>
+    <g id="wing">
+      <path d="m13 8-9 17v50l9 17 13-13V21z" class="panel"/>
+      <path d="M14 16 8 28v44l6 12 8-8V24z" class="shade"/>
+      <path d="m8 28 7 22-7 22m14-48-7 26 7 26m-8-60 1 68M6 50h18" class="line"/>
+      <circle cx="15" cy="50" r="4"/>
+    </g>
+    <g id="leg">
+      <path d="m-5 0 1 17-1 19H5L4 17 5 0Z" class="panel"/>
+      <path d="M0 3v11m0 6v12" class="line"/>
+      <circle cy="17" r="4"/><circle cy="35" r="4.8"/>
+      <path d="M-6 35H6l2 6H-8Z"/>
+    </g>
+  </defs>
+  <!-- Millennium Falcon -->
+  <g>
+    <path class="panel" d="m26 80 2 5q20 14 40 0l2-5"/>
+    <circle cx="48" cy="58" r="32"/>
+    <path class="panel" d="M18 51 27 25 41 7v31L30 52Zm60 0L69 25 55 7v31l11 14Z"/>
+    <path class="line" d="M24 34h17m14 0h17M28 24h13m14 0h13M33 43l6-6M63 43l-6-6"/>
+    <path d="m70 52 8-10V31h8v16L74 61" class="panel"/>
+    <path d="m76 34 1-9 2-4h6l2 4 1 9Z"/>
+    <path d="M78 26h8m-4 0v7m-5 6h10" class="line"/>
+    <path d="M15 54h66v10H15z" class="panel"/>
+    <path d="M14 52h6v14h-6zm62 0h6v14h-6zM42 27h12v32H42z"/>
+    <path d="M41 28h14v6H41z" class="panel"/>
+    <path d="M48 35v11m-4-5h8M22 58h12m28 0h12m-42 6-9 10m41-10 9 10M43 67l-3 17m13-17 3 17" class="line"/>
+    <circle cx="48" cy="58" r="12" class="panel"/><circle cx="48" cy="58" r="7"/>
+    <path d="m44 55 8 6m-7 0 6-6" class="line"/>
+    <g class="shade" stroke-width="1.6">
+      <circle cx="33" cy="72" r="2.8"/><circle cx="40" cy="75" r="2.8"/><circle cx="48" cy="76" r="2.8"/>
+      <circle cx="56" cy="75" r="2.8"/><circle cx="63" cy="72" r="2.8"/><circle cx="48" cy="83" r="2.4"/>
+    </g>
+    <path d="M31 46v6" class="line"/><ellipse cx="29" cy="45" rx="8.2" ry="4.3" transform="rotate(-20 29 45)"/>
+  </g>
+  <!-- X-wing -->
+  <g transform="translate(100 0)">
+    <path d="M7 27 48 44l45-17v5L59 52 93 69v5L50 57 7 74v-5l35-17L7 32Z" class="panel"/>
+    <path d="M7 18v16m86-16v16M7 65v16m86-16v16" stroke-width="2.8"/>
+    <path d="M10 30 26 38m64-8-16 8M10 71l16-8m64 8-16-8" class="line"/>
+    <path d="M26 35v8m-4-10v8m52-6v8m4-10v8M26 58v8m-4-6v8m52-10v8m4-6v8" class="detail"/>
+    <path d="M33 41h34v19H33z" class="shade"/>
+    <use href="#pod" x="33" y="42"/><use href="#pod" x="67" y="42"/>
+    <use href="#pod" x="33" y="59"/><use href="#pod" x="67" y="59"/>
+    <path d="m41 49 4-13h10l4 13-4 14H45Z"/>
+    <path d="m44 48 3-9h6l3 9Z" class="shade"/><path d="M43 53h14m-13 4h12" class="line"/>
+  </g>
+  <!-- Vader -->
+  <g transform="translate(200 0)">
+    <path d="M49 7Q23 8 19 36 16 56 6 78l21 7 11-11h24l11 11 21-7Q84 56 81 36 77 8 49 7Z" class="panel"/>
+    <path d="M19 37q23-8 30 0 10-8 32 0l-5 17 9 20-15 5-40 1-15-6 10-20Z" class="shade"/>
+    <path d="M45 8h10l3 26-8 4-8-4z"/>
+    <path d="m23 39 15-3 12 6 12-6 15 3-3 19-6 19-18 14-18-14-6-19Z"/>
+    <path class="dark" d="M28 42q10-3 18 6l-2 5q-12 3-16-11ZM72 42q-10-3-18 6l2 5q12 3 16-11Z"/>
+    <path class="shade" d="m27 53 16 6-10 11Zm46 0-16 6 10 11Z"/>
+    <path d="M45 60h10l12 18H33Z" class="panel"/>
+    <path d="M50 64v11m-5-9-1 9m11-9 1 9M43 81l7 6 7-6" class="line"/>
+    <circle cx="33" cy="77" r="3"/><circle cx="67" cy="77" r="3"/><circle cx="50" cy="57" r="3"/>
+    <path d="M29 28q3-10 10-12m-15 46-4 9m54-9 4 9" class="line"/>
+  </g>
+  <!-- Death Star -->
+  <g transform="translate(300 0)">
+    <circle cx="50" cy="50" r="42"/>
+    <path class="panel" d="M12 67a42 42 0 0 0 76-34q5 29-23 41-23 10-53-7Z" stroke="none"/>
+    <path d="M9 48h82v5H9z" class="shade"/>
+    <path d="M31 14h20v5h20m-22 8h23v5h10M10 40h8m26-1h8v3h20v-4h14M13 60h22v4h18v-5h14m5 2h15M23 72h18v4h19m0-6h17m-10 8h11M33 84h16" class="line"/>
+    <path d="M61 13v6m5 13v9M55 53v6m21-6v8M21 60v6h7m4 7v5m12-14v5h10m14-9v9M54 83h9M31 22h-8m40 1h-7M18 44h-4m32 0h14" class="detail"/>
+    <ellipse cx="33" cy="31" rx="14" ry="11.5" class="panel" transform="rotate(-32 33 31)"/>
+    <path d="M22 36q5-14 22-11" class="line"/>
+    <circle class="shade" cx="34" cy="32" r="3"/>
+  </g>
+  <!-- TIE fighter -->
+  <g transform="translate(400 0)">
+    <path d="m18 42 30 3 34-3v16l-34-3-30 3Z" class="panel"/>
+    <path d="M29 44v12m42-12v12" class="line"/>
+    <use href="#wing"/><use href="#wing" transform="translate(100 0) scale(-1 1)"/>
+    <circle cx="50" cy="50" r="18"/><circle cx="50" cy="50" r="14" class="panel"/>
+    <path class="shade" d="m47 43 6 0 5 7-5 7h-6l-5-7Z"/>
+    <path d="m47 43-4-5m10 5 4-5m-10 19-4 5m10-5 4 5M36 50h6m16 0h6" class="line"/>
+  </g>
+  <!-- AT-AT -->
+  <g transform="translate(500 0)">
+    <use href="#leg" transform="translate(47 48) rotate(12)"/><use href="#leg" transform="translate(81 47) rotate(-9)"/>
+    <path d="M35 38H19l-1 9 18-1Z" class="shade"/>
+    <path d="M6 36h12l5 5-1 11H9l-6-6Z"/>
+    <path d="M5 42h11m-7 5h4m4 5v4H7m17-16v6m4-6v6" class="line"/>
+    <path d="M37 44h48l-5 11H43z" class="shade"/>
+    <use href="#leg" transform="translate(41 49) rotate(-11)"/><use href="#leg" transform="translate(75 50) rotate(13)"/>
+    <path d="M31 44V24l7-11h39l10 10 4 21-10 7H40Z"/>
+    <path d="M32 39h58l1 5-10 7H40l-9-7Z" class="panel"/>
+    <path d="M41 14v24m36-24v24M47 13l4 6h17l3-6M35 27v8m50-7 2 8M48 24v8m25-8v8" class="line"/>
+    <path d="M55 24h10v13H55z" class="panel"/><circle cx="41" cy="48" r="5"/><circle cx="76" cy="49" r="5"/>
+    <path class="line" d="M47 44h22M11 37l1-3h4"/>
+  </g>
+</svg>

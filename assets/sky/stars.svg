@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="510" viewBox="0 0 380 510" fill="none">
+  <defs>
+    <path id="nova" d="M0-9Q.5-.6 6.5 0 .5.6 0 9-.5.6-6.5 0-.5-.6 0-9" fill="white"/>
+    <path id="gleam" d="M0-5V5M-4 0H4" stroke="#4372a4" stroke-width="1.25" stroke-linecap="round"/>
+    <circle id="dot" r="1.25"/>
+  </defs>
+  <g fill="#527ba8" opacity=".62">
+    <use href="#dot" x="23" y="179"/><use href="#dot" x="174" y="240"/><use href="#dot" x="358" y="51"/>
+    <use href="#dot" x="212" y="383"/><use href="#dot" x="296" y="141"/><use href="#dot" x="48" y="483"/>
+    <use href="#dot" x="203" y="56"/><use href="#dot" x="88" y="346"/><use href="#dot" x="359" y="280"/>
+    <use href="#dot" x="59" y="301"/><use href="#dot" x="303" y="442"/><use href="#dot" x="141" y="115"/>
+  </g>
+  <g fill="white">
+    <use href="#nova" x="32" y="39"/><use href="#nova" x="147" y="199"/>
+    <use href="#nova" x="76" y="429"/><use href="#nova" x="313" y="97"/>
+    <use href="#nova" x="194" y="455"/><use href="#nova" x="349" y="210"/>
+    <use href="#nova" x="31" y="264"/><use href="#nova" x="330" y="374"/>
+    <use href="#dot" x="64" y="54"/><use href="#dot" x="87" y="206"/><use href="#dot" x="19" y="355"/>
+    <use href="#dot" x="53" y="205"/><use href="#dot" x="350" y="26"/><use href="#dot" x="284" y="187"/>
+    <use href="#dot" x="46" y="388"/><use href="#dot" x="327" y="221"/><use href="#dot" x="110" y="107"/>
+    <use href="#dot" x="15" y="138"/><use href="#dot" x="157" y="120"/><use href="#dot" x="163" y="412"/>
+    <use href="#dot" x="228" y="142"/><use href="#dot" x="80" y="91"/><use href="#dot" x="61" y="243"/>
+    <use href="#dot" x="23" y="435"/><use href="#dot" x="240" y="281"/><use href="#dot" x="369" y="321"/>
+    <use href="#dot" x="202" y="325"/><use href="#dot" x="316" y="459"/><use href="#dot" x="331" y="466"/>
+    <circle cx="25" cy="195" r="2.5"/><circle cx="309" cy="297" r="2"/><circle cx="215" cy="489" r="2"/>
+    <circle cx="69" cy="118" r="2.5"/><circle cx="91" cy="313" r="2"/><circle cx="148" cy="383" r="2.5"/>
+  </g>
+  <g opacity=".55">
+    <use href="#gleam" x="74" y="172"/><use href="#gleam" x="190" y="96"/>
+    <use href="#gleam" x="33" y="336"/><use href="#gleam" x="336" y="156"/>
+    <use href="#gleam" x="107" y="464"/><use href="#gleam" x="286" y="398"/>
+    <use href="#gleam" x="362" y="415"/>
+  </g>
+</svg>

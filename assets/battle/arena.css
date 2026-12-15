@@ -1,0 +1,220 @@
+/* While waiting, the six ships are part of the site's shared sky. */
+#miscellaneous { display: none; }
+body:has(#miscellaneous:target) :is(.layout, footer) { display: none; }
+body:has(#miscellaneous:target:not([data-phase="ready"])) .margin-art i { visibility: hidden; }
+body:has(#miscellaneous:target:not([data-phase="ready"])) .frost::after { mask-image: none; }
+body:has(#miscellaneous:target[data-phase="playing"]) .margin-art {
+  width: 17vw;
+  transition: width 1.2s ease-in-out;
+}
+#miscellaneous[data-phase="ready"] :is(.battle-score, canvas, .battle-controls),
+#miscellaneous[data-phase="playing"] .battle-invite { display: none; }
+#miscellaneous[data-phase="entering"] :is(.battle-score, .battle-controls) { visibility: hidden; }
+.battle-invite {
+  position: absolute;
+  z-index: 1;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  padding: 1.55em 1.65em;
+  width: max-content;
+  text-align: center;
+  white-space: nowrap;
+  color: var(--ink);
+  font: 500 clamp(20px, 2.48vw, 38px)/1.55 var(--serif);
+  letter-spacing: -.028em;
+  border-radius: 22px;
+  border: 1px solid #ffffffed;
+  background: linear-gradient(115deg, #ffffffe0, #f8fdff9c 48%, #ffffffca);
+  box-shadow: 0 14px 48px #1d487512, inset 0 1px 2px white, inset 0 0 26px #ffffffab;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+.battle-invite button {
+  --accent: var(--ally);
+  color: var(--accent);
+  font-weight: 720;
+  letter-spacing: inherit;
+  outline-color: var(--accent);
+  text-underline-offset: .16em;
+  text-decoration: underline .045em transparent;
+  transition: text-decoration-color .18s;
+}
+.battle-invite button + button { --accent: var(--foe); }
+.battle-invite button::before {
+  content: "";
+  display: inline-block;
+  width: .45em;
+  height: .52em;
+  vertical-align: .005em;
+  margin: 0 .18em 0 .06em;
+  background: currentColor;
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+  transition: transform .2s ease-out;
+}
+.battle-invite button:is(:hover, :focus-visible) { text-decoration-color: currentColor; }
+.battle-invite button:is(:hover, :focus-visible)::before { transform: translateX(.08em); }
+[data-phase="entering"] .battle-invite {
+  opacity: 0;
+  transform: translate(-50%, -50%) scale(.96);
+  transition: opacity .38s, transform .45s;
+  pointer-events: none;
+}
+[data-phase="playing"] :is(.battle-score, .battle-controls) {
+  animation: hud-in .32s ease-out both;
+}
+@keyframes hud-in { from { opacity: 0; } }
+@media (max-width: 750px) {
+  .battle-invite { padding: 1.4em 1em; font-size: 2.9vw; }
+}
+@media (max-width: 620px) {
+  body:has(#miscellaneous:target) .margin-art { width: 10vw; }
+  .battle-invite { font-size: clamp(16px, 4.85vw, 26px); border-radius: 17px; }
+  .battle-invite span { display: block; margin-top: .38em; }
+  .battle-invite button { min-height: 40px; }
+}
+#miscellaneous:target {
+  display: block;
+  position: fixed;
+  inset: calc(var(--bar) + 1px) 0 0;
+  overflow: hidden;
+  outline: 0;
+  --ally: #185eb2;
+  --foe: #b2364a;
+  --hud: 58px;
+  --controls: 44px;
+  --edge: clamp(10px, 2.5vh, 30px);
+}
+.battle-symbols { position: absolute; width: 0; height: 0; }
+#miscellaneous canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.battle-score, .battle-controls, .battle-result {
+  position: absolute;
+  z-index: 1;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  color: var(--ink);
+  border-radius: 50px;
+  border: 1px solid #fff;
+  background: linear-gradient(110deg,#faffffba,#ffffff9c);
+  box-shadow: 0 5px 24px #1e4c8512, inset 0 0 8px #ffffff73;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  font-variant-numeric: tabular-nums;
+}
+.battle-score {
+  top: var(--edge);
+  height: var(--hud);
+  justify-content: space-between;
+  gap: 21px;
+  padding: 0 22px;
+  font-weight: 580;
+  font-size: 17px;
+}
+.fleet { display: flex; align-items: center; gap: 8px; min-width: 121px; }
+.republic { color: var(--ally); }
+.empire { color: var(--foe); justify-content: flex-end; }
+.fleet svg { width: 26px; height: 26px; fill: currentColor; }
+.fleet b { font-size: 20px; font-weight: 680; margin: 0 3px; }
+.charge-meter {
+  width: clamp(190px,16vw,265px);
+  font-size: 14px;
+  padding-inline: 22px;
+  border-inline: 1px solid #47699133;
+  line-height: 1.1;
+}
+.charge-meter > div:first-child { display: flex; justify-content: space-between; }
+#charge-text { color: #096c5c; }
+.charge-track { background: #335b7a26; height: 5px; margin-top: 6px; border-radius: 4px; overflow: hidden; }
+.charge-track i {
+  display: block;
+  height: 100%;
+  transform-origin: left;
+  transform: scaleX(0);
+  border-radius: 4px;
+  background: linear-gradient(90deg,#198a86,#07c784);
+}
+.battle-controls {
+  bottom: var(--edge);
+  padding: 0 5px;
+  font-size: 16px;
+  height: var(--controls);
+  color: #224467;
+}
+.battle-controls button {
+  display: grid;
+  place-items: center;
+  height: 36px;
+  min-width: 36px;
+  border-radius: 50%;
+  font-size: 16px;
+  font-weight: 650;
+}
+.battle-controls button:hover { color: #114f90; background: #d4e6fa; }
+.battle-controls svg { width: 19px; height: 19px; }
+#battle-play svg { fill: currentColor; }
+#battle-time { padding: 0 15px 0 2px; margin-right: 3px; line-height: 1.2; border-right: 1px solid #47699140; font-weight: 540; }
+.battle-result {
+  --accent: var(--ally);
+  top: 50%;
+  transform: translate(-50%,-50%);
+  flex-direction: column;
+  text-align: center;
+  width: min(406px, 89%);
+  padding: 32px 16px;
+  border-radius: 26px;
+  background: linear-gradient(130deg, #ffffffed,#f6fbffe0);
+  box-shadow: 0 20px 70px #15386d20, inset 0 0 42px #ffffffe0;
+  animation: arrival .45s ease-out both;
+}
+.battle-result[data-winner="empire"] { --accent: var(--foe); }
+.battle-result svg { width: 60px; height: 60px; fill: var(--accent); }
+.battle-result h2 { font-size: clamp(28px, 5vw, 37px); margin: 12px auto 5px; }
+.battle-result p { font-size: 17px; color: #405970; }
+.battle-result button {
+  margin-top: 22px;
+  padding: 8px 26px;
+  color: white;
+  background: var(--accent);
+  font-size: 17px;
+  font-weight: 600;
+  border-radius: 32px;
+}
+.battle-result button:hover { filter: brightness(1.12); }
+@keyframes arrival {
+  from { transform: translate(-50%,-46%) scale(.93); opacity: 0; }
+}
+@media (max-width: 640px) {
+  #miscellaneous:target { --hud: 50px; --controls: 40px; --edge: 12px; }
+  .battle-score { gap: 8px; padding-inline: 11px; font-size: 14px; }
+  .fleet { gap: 4px; min-width: 87px; }
+  .fleet svg { width: 18px; height: 18px; }
+  .fleet b { font-size: 16px; margin: 0; }
+  .charge-meter { width: clamp(112px,31vw,165px); padding-inline: 9px; font-size: 12px; }
+}
+@media (max-width: 365px) {
+  nav { gap: 2.8vw; font-size: .8rem; }
+  .fleet { min-width: 70px; }
+  .fleet svg { display: none; }
+  .battle-score { gap: 4px; padding-inline: 8px; }
+}
+@media (max-height: 475px) {
+  #miscellaneous:target { --edge: 4px; --hud: 40px; --controls: 32px; }
+  .battle-controls button { height: 30px; }
+  .battle-result { padding-block: 14px; }
+  .battle-result svg { height: 38px; width: 38px; }
+  .battle-result h2 { margin-top: 4px; font-size: 26px; }
+  .battle-result button { margin-top: 9px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .battle-result, [data-phase="playing"] :is(.battle-score, .battle-controls) { animation: none; }
+  body:has(#miscellaneous:target) .margin-art, .battle-invite button::before { transition: none !important; }
+}
+@media print { #miscellaneous:target { display: none; } }

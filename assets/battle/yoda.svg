@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 120 120" fill="#f7fcff" stroke="#2d5682" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+  <title>Yoda</title>
+  <defs>
+    <g id="ear">
+      <path fill="#d1e8e8" d="M40 42C32 46 16 32 2 33 13 38 12 54 29 59q5 2 10-1"/>
+      <path fill="#86b3c4" d="M34 47 14 39q4 4 7 10 4-1 9 5l5-2" stroke-width="1.8"/>
+      <path d="M36 38 28 36l6 7-6 2 6 4q-1 6-5 12l7-2-2 7 7-5" stroke-width="1.9"/>
+    </g>
+    <g id="eye">
+      <path fill="#91b9c7" stroke="none" d="M37 49q5-8 20 2l-1 8q-6 9-15 0Z"/>
+      <path d="M39 52q7-4 16 3-6 6-13 1Z" stroke-width="1.9"/>
+      <circle cx="48" cy="54.4" r="3.3" fill="#1d3f60" stroke="none"/>
+      <circle cx="49" cy="53.8" r=".96" stroke="none"/>
+      <path d="M37 49q4-6 10-3l10 5" stroke-width="3" fill="none"/>
+      <path d="M41 59q5 4 10 1m-11-4-3 2m6 6 4 5" stroke-width="1.6" fill="none"/>
+    </g>
+  </defs>
+  <!-- Folded collar and the edges of the robe. -->
+  <path fill="#53789e" d="M28 92q3-15 19-20h26q16 5 19 20l-16 5H44Z"/>
+  <path fill="#b7d3e9" d="m47 73 18 15 9-8-16 17H45L27 91q3-10 20-18Z"/>
+  <path d="M57 97q14-15 18-25 14 6 18 20l-18 5Z"/>
+  <path d="m76 84-6 8m-33-9 5 8m1-15 13 14" fill="none" stroke-width="2"/>
+  <g transform="rotate(3 60 53)">
+    <use href="#ear"/><use href="#ear" transform="translate(120) scale(-1 1)"/>
+    <path fill="#d7edeb" d="M33 49Q31 42 38 36C41 25 51 21 60 21S79 25 82 36Q89 42 87 49L84 60Q84 68 75 72L69 79Q60 84 51 79L45 72Q36 68 36 60Z"/>
+    <path fill="#9bc4cf" stroke="none" d="M61 23q16 3 17 15l4 9-5 9 3 5-9 8-1 6 6-5 6-5 4-19-6-10Q77 24 61 23M44 70l6 3 8 2h9l4-2q-2 10-16 6Z"/>
+    <path d="M45 35q7-3 11-1m8 0q6-1 11 1m-25-6 7 1m6 0 6-1M42 41q5-3 13 0m10 0q6-3 13 0" fill="none" stroke-width="1.8"/>
+    <path d="m52 42 6 5m10-5-6 5m-2-12v5" stroke-width="2"/>
+    <use href="#eye"/><use href="#eye" transform="translate(120) scale(-1 1)"/>
+    <path d="M57 55q1 2-2 5l-1 3q2-1 6 1 4-2 6-1l-1-3q-3-3-2-5" fill="#b8dcdf" stroke-width="2.1"/>
+    <path d="m53 64-5 6m19-6 5 6m-20 1q8-4 16 0m-12 3h8" fill="none" stroke-width="2"/>
+  </g>
+</svg>

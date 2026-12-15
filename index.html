@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <!-- 修改 1：浏览器标签页标题和搜索结果简介 -->
+    <!-- 修改 1：标签页标题和搜索简介 -->
     <title>Haoyu Wang | Academic Homepage</title>
     <meta
       name="description"
@@ -59,259 +59,543 @@
       }
     </script>
 
-    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" href="assets/favicon.svg?v=9ed6c59c" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css?v=b5c559a7" />
+    <link rel="stylesheet" href="assets/sky/glass.css" />
+    <link rel="stylesheet" href="assets/battle/arena.css" />
+    <link rel="stylesheet" href="assets/battle/hologram.css" />
+    <script defer src="publications.js"></script>
+    <script defer src="assets/battle/simulation.js"></script>
+    <script defer src="assets/battle/arena.js"></script>
   </head>
 
-  <body>
+  <body id="top">
     <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="masthead">
+      <div class="container">
+        <a class="brand" href="#about" aria-label="Haoyu Wang">
+          <img src="assets/favicon.svg?v=9ed6c59c" alt="" width="42" height="35" />
+          <span>Haoyu Wang</span>
+        </a>
+        <nav aria-label="Main">
+          <a href="#about">About Me</a>
+          <a href="#research">Research</a>
+          <a href="#miscellaneous">Miscellaneous</a>
+        </nav>
+      </div>
+    </header>
+    <div class="glass-sky" aria-hidden="true">
+      <div class="frost"></div>
+      <div class="margin-art port">
+        <i class="falcon"></i><i class="xwing"></i><i class="yoda"></i>
+      </div>
+      <div class="margin-art starboard">
+        <i class="station"></i><i class="vader"></i><i class="tie"></i>
+      </div>
+    </div>
 
-    <main id="main-content" class="container">
-      <!-- ============================================================
-        修改 2：照片与基本信息
-        - 把 assets/profile-placeholder.svg 换成你的照片，例如 assets/profile.jpg
-        - 建议使用正方形照片，尺寸至少 600 x 600 像素
-        - 修改姓名、学校、邮箱和个人链接
-      ============================================================= -->
-      <header class="profile">
-        <img
-          class="portrait"
-          src="assets/photo.jpg"
-          alt="Portrait of Haoyu Wang"
-          width="210"
-          height="210"
-        />
-
-        <div class="profile-copy">
-          <h1>Haoyu Wang</h1>
-
-          <p class="profile-links">
-            <span>
-              <svg class="inline-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                <rect x="3" y="5" width="18" height="14" rx="2" />
-                <path d="m3.5 7 8.5 6 8.5-6" />
-              </svg>
-              <a href="mailto:why18061297@gmail.com">why18061297@gmail.com</a>
-            </span>
-            <a
-              href="https://scholar.google.com/citations?user=5UsbgVEAAAAJ&hl=zh-CN"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <svg class="inline-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                <path d="m2 9 10-5 10 5-10 5-10-5Zm4 2v5c3 3 9 3 12 0v-5m4-2v6" />
-              </svg>
-              Google Scholar
-            </a>
-          </p>
+    <main id="miscellaneous" tabindex="-1" aria-label="Fleet battle" data-phase="ready">
+      <p class="battle-invite">
+        To <button type="button">play</button>, or not to <button type="button">play</button>, <span>that is the question.</span>
+      </p>
+      <svg class="battle-symbols" aria-hidden="true">
+        <defs>
+          <symbol id="wing-mark" viewBox="0 0 100 100">
+            <title>Jedi Order</title>
+            <path d="M50 97C29 97 12 85 4.5 67.6H12L1 57Q0 51 0 44H9L1.2 36.4Q6 17 21 6.8C23.4 5.1 26.6 7.3 25.5 10.5C21.4 22.7 25 33.4 34.3 40.7Q37 43 34.4 45.5C20.6 58.1 27 80.5 45.4 84.5L46 72.6L41 76Q37.8 77.3 38.8 73.7L42.4 67.8L35 66.3Q32 65 35 63.4L42.4 61.9L38.8 55.9Q37.9 52.4 41.1 53.8L46.4 57.5L48.5 4.5Q48.6 3 50 3Q51.4 3 51.5 4.5L53.6 57.5L58.9 53.8Q62.1 52.4 61.2 55.9L57.6 61.9L65 63.4Q68 65 65 66.3L57.6 67.8L61.2 73.7Q62.2 77.3 59 76L54 72.6L54.6 84.5C73 80.5 79.4 58.1 65.6 45.5Q63 43 65.7 40.7C75 33.4 78.6 22.7 74.5 10.5C73.4 7.3 76.6 5.1 79 6.8Q94 17 98.8 36.4L91 44H100Q100 51 99 57L88 67.6H95.5C88 85 71 97 50 97Z"/>
+          </symbol>
+          <symbol id="hex-mark" viewBox="0 0 40 40">
+            <path fill-rule="evenodd" d="m20 1 16.5 9.5v19L20 39 3.5 29.5v-19Zm0 4L7 12.5v15L20 35l13-7.5v-15Zm0 3 4 3-1 4 5-1 2 4-4 3 4 3-2 4-5-1 1 3-4 2-4-2 1-3-5 1-2-4 4-3-4-3 2-4 5 1-1-4Zm0 9-3 2v4l3 2 3-2v-4Z"/>
+          </symbol>
+        </defs>
+      </svg>
+      <div class="battle-score">
+        <div class="fleet republic">
+          <svg aria-hidden="true"><use href="#wing-mark"/></svg>
+          <span>Republic</span><b id="blue-count">6</b>
         </div>
-      </header>
-
-      <!-- ============================================================
-        修改 3：个人介绍（按你的要求，只保留两段）
-        直接替换下面两个段落中的文字和链接即可。
-      ============================================================= -->
-      <section class="about" aria-label="About me">
-        <p>
-          I am pursuing my Ph.D. in Computer Science at the Pennsylvania State University, where I have been very fortunate to be advised by
-          <a href="https://pwu.netlify.app/">Prof. Pei Wu</a>.
-        </p>
-        <p>
-          Before joining Penn State, I completed a B.S. in Mathematics with a
-          minor in Computer Science and an M.E. in Computer Engineering at USTC,
-          where I was advised by Prof. Xue Chen.
-        </p>
-      </section>
-
-      <section class="research-interests" aria-labelledby="research-interests-title">
-        <h2 id="research-interests-title">Research Interests</h2>
-        <dl>
-          <div>
-            <dt>
-              <svg class="inline-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                <ellipse cx="12" cy="12" rx="10" ry="4" />
-                <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)" />
-                <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(-60 12 12)" />
-                <circle cx="12" cy="12" r="1" fill="currentColor" stroke="none" />
-              </svg>
-              Quantum Computing
-            </dt>
-            <dd>
-              Designing quantum algorithms with provable, unconditional quantum advantage, and advancing
-              their experimental demonstration and practical applications.
-            </dd>
-          </div>
-          <div>
-            <dt>
-              <svg class="inline-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                <rect x="9" y="2" width="6" height="6" rx="1" />
-                <rect x="2" y="16" width="6" height="6" rx="1" />
-                <rect x="16" y="16" width="6" height="6" rx="1" />
-                <path d="M12 8v4M5 16v-4h14v4" />
-              </svg>
-              Computational Complexity
-            </dt>
-            <dd>
-              Characterizing the power and limits of fundamental computational models and the relationships
-              among them, with a focus on communication complexity and quantum complexity theory.
-            </dd>
-          </div>
-          <div>
-            <dt>
-              <svg class="inline-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                <rect x="5" y="5" width="14" height="14" rx="2" />
-                <rect x="9" y="9" width="6" height="6" rx="1" />
-                <path d="M9 2v3m6-3v3m-6 14v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3" />
-              </svg>
-              AI-Driven Scientific Discovery
-            </dt>
-            <dd>
-              Building efficient verifiers and AI-agent workflows for specific scientific problems,
-              leveraging AI scaling to discover designs beyond human reach. Particularly interested in AI-driven quantum design.
-            </dd>
-          </div>
-        </dl>
-        <p class="research-note">
-          I also have a side interest in exploring new approaches to conduct theoretical research in the age of AI
-          and addressing challenges in scholarly practice.
-        </p>
-      </section>
-
-      <!-- ============================================================
-        修改 4：论文列表
-        复制一整段 <article class="publication">...</article> 来新增论文。
-        用 <strong>...</strong> 加粗你自己的姓名。
-      ============================================================= -->
-      <section class="publications" aria-labelledby="publications-title">
-        <h2 id="publications-title">Publications</h2>
-        <p class="publication-note">
-          Authors are listed in alphabetical order unless otherwise stated.
-        </p>
-
-        <div class="publication-list">
-          <article class="publication">
-            <div class="publication-heading">
-              <h3>Exponential Quantum Space Advantage for Approximating Max-kSAT in the Streaming Setting</h3>
-              <p class="venue">Preprint</p>
-            </div>
-            <p class="authors">
-              <strong>Haoyu Wang</strong>, <a href="https://guangxu-yang.github.io/">Guangxu Yang</a>.
-            </p>
-            <div class="paper-resources">
-              <p class="paper-links">
-                <a href="assets/paper-quantum-streaming-maxksat.pdf" target="_blank" rel="noopener noreferrer">[PDF]</a>
-                <a href="assets/slides-quantum_streaming_maxksat.pdf" target="_blank" rel="noopener noreferrer">[Slides]</a>
-                <a href="https://arxiv.org/abs/2606.05366" target="_blank" rel="noopener noreferrer">[arXiv]</a>
-              </p>
-              <details class="paper-summary">
-                <summary>Summary</summary>
-                <p>
-                  Designed a quantum streaming algorithm for Max-<i>k</i>SAT with an exponential quantum advantage
-                  in memory space.
-                  Together with prior work, this completes the classification of which Boolean Max-2CSPs admit
-                  an exponential quantum space advantage.
-                  Built an efficient linear-programming verifier and an AI agent to push the approximation ratio
-                  to 0.7426, close to 0.75, the best possible for an exponential advantage.
-                </p>
-              </details>
-            </div>
-          </article>
-
-          <article class="publication">
-            <div class="publication-heading">
-              <h3>Exponential Quantum Advantage in Number-on-Forehead Communication</h3>
-              <p class="venue">Preprint</p>
-            </div>
-            <p class="authors">
-              <strong>Haoyu Wang</strong>, <a href="https://pwu.netlify.app/">Pei Wu</a>, <a href="https://guangxu-yang.github.io/">Guangxu Yang</a>.
-            </p>
-            <div class="paper-resources">
-              <p class="paper-links">
-                <a href="assets/paper-quantum-advantage-nof.pdf" target="_blank" rel="noopener noreferrer">[PDF]</a>
-                <a href="assets/slides-quantum-advantage-nof.html?v=8115e60#s1" target="_blank" rel="noopener noreferrer">[Slides]</a>
-                <a href="https://arxiv.org/abs/2609.40273" target="_blank" rel="noopener noreferrer">[arXiv]</a>
-              </p>
-              <details class="paper-summary">
-                <summary>Summary</summary>
-                <p>
-                  Proved the first exponential quantum advantage in the general Number-on-Forehead model, the
-                  strongest classical model allowing overlapping inputs and arbitrary interaction. Resolved a 2008
-                  open problem posed by Gavinsky and Pudlák.
-                </p>
-              </details>
-            </div>
-          </article>
-
-          <article class="publication">
-            <div class="publication-heading">
-              <h3>An Explicit and Optimal Separation of BPP from NP in Number-on-Forehead Communication Complexity</h3>
-              <p class="venue">Preprint</p>
-            </div>
-            <p class="authors">
-              <strong>Haoyu Wang</strong>, <a href="https://kobe-yimeng-wang.github.io/"> Yimeng Wang</a>, <a href="https://pwu.netlify.app/">Pei Wu</a>.
-            </p>
-            <div class="paper-resources">
-              <p class="paper-links">
-                <a href="assets/paper-bpp-vs-np-nof.pdf" target="_blank" rel="noopener noreferrer">[PDF]</a>
-                <a href="https://eccc.weizmann.ac.il/report/2026/187/" target="_blank" rel="noopener noreferrer">[ECCC]</a>
-              </p>
-              <details class="paper-summary">
-                <summary>Summary</summary>
-                <p>
-                  Gave an optimal separation of randomized from nondeterministic communication for any fixed
-                  number of players in the NOF model. Before, strong explicit separations were known only for the three-player case.
-                </p>
-              </details>
-            </div>
-          </article>
-
-          <article class="publication">
-            <div class="publication-heading">
-              <h3>Efficient Randomized Communication Without Large Monochromatic Rectangles</h3>
-              <p class="venue">Preprint</p>
-            </div>
-            <p class="authors">
-              <strong>Haoyu Wang</strong>, <a href="https://pwu.netlify.app/">Pei Wu</a>.
-            </p>
-            <div class="paper-resources">
-              <p class="paper-links">
-                <a href="assets/paper-monochromatic-rectangles.pdf" target="_blank" rel="noopener noreferrer">[PDF]</a>
-                <a href="assets/slides-monochromatic-rectangles.html?v=8115e60#s1" target="_blank" rel="noopener noreferrer">[Slides]</a>
-                <a href="https://eccc.weizmann.ac.il/report/2026/190/" target="_blank" rel="noopener noreferrer">[ECCC]</a>
-              </p>
-              <details class="paper-summary">
-                <summary>Summary</summary>
-                <p>Separated randomized from deterministic communication even with arbitrary NP oracles.</p>
-              </details>
-            </div>
-          </article>
-
-          <article class="publication">
-            <div class="publication-heading">
-              <h3>Randomized and Quantum Lifting for One-Way Conservative NOF Model</h3>
-              <p class="venue">MFCS, 2026</p>
-            </div>
-            <p class="authors">
-              <strong>Haoyu Wang</strong>, <a href="https://pwu.netlify.app/">Pei Wu</a>.
-            </p>
-            <div class="paper-resources">
-              <p class="paper-links">
-                <a href="assets/paper-one-way-conservative-nof.pdf" target="_blank" rel="noopener noreferrer">[PDF]</a>
-                <a href="assets/slides-randomized_and_quantum_liftings.pdf" target="_blank" rel="noopener noreferrer">[Slides]</a>
-              </p>
-              <details class="paper-summary">
-                <summary>Summary</summary>
-                <p>
-                  Built randomized and quantum lifting theorems that turn two-party lower bounds into multiparty
-                  ones in a restricted NOF model, yielding an exponential quantum-vs-classical separation.
-                </p>
-              </details>
-            </div>
-          </article>
-
+        <div class="charge-meter">
+          <div>Death Star <span id="charge-text">0%</span></div>
+          <div class="charge-track" role="progressbar" aria-label="Death Star charge" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"><i></i></div>
         </div>
-      </section>
+        <div class="fleet empire">
+          <b id="red-count">6</b><span>Empire</span>
+          <svg aria-hidden="true"><use href="#hex-mark"/></svg>
+        </div>
+      </div>
+      <canvas aria-label="Automatic battle. The Republic must destroy the Death Star before it reaches full charge."></canvas>
+      <div class="battle-controls">
+        <button id="battle-play" aria-label="Pause" title="Pause">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zm8 0h4v16h-4z"/></svg>
+        </button>
+        <time id="battle-time">00:00</time>
+        <button id="battle-speed" aria-label="Change speed" title="Change speed">1&times;</button>
+        <button id="battle-restart" aria-label="Restart" title="Restart">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10a8 8 0 1 1 .8 7M4 4v6h6"/></svg>
+        </button>
+      </div>
+      <div class="battle-result" role="status" hidden>
+        <svg aria-hidden="true"><use href="#wing-mark"/></svg>
+        <h2></h2>
+        <p></p>
+        <button type="button">Play again</button>
+      </div>
+      <!-- A private transmission appears only after a Republic victory. -->
+      <div id="transmission" hidden data-nosnippet>
+        <button class="projector" type="button" aria-controls="hologram" aria-expanded="false"
+                aria-label="Play hologram" title="Play hologram">
+          <svg class="signal" viewBox="0 0 100 76" aria-hidden="true">
+            <defs>
+              <linearGradient id="signal-beam" x2="0" y2="1">
+                <stop stop-color="#1fb5ff" stop-opacity="0"/>
+                <stop offset="1" stop-color="#04b7ff" stop-opacity=".8"/>
+              </linearGradient>
+            </defs>
+            <path d="M14 4h72L54 76h-8Z" fill="url(#signal-beam)"/>
+            <g stroke="#145da4" fill="#efffff" stroke-linejoin="round" stroke-width="3">
+              <rect x="30" y="14" width="40" height="28" rx="4"/>
+              <path d="M31 17 50 31 69 17M32 40l12-12m24 12L56 28" fill="none"/>
+            </g>
+          </svg>
+          <svg class="emitter" viewBox="0 0 200 100" aria-hidden="true">
+            <defs>
+              <linearGradient id="metal">
+                <stop stop-color="#233d60"/><stop offset=".13" stop-color="#83b4d4"/>
+                <stop offset=".25" stop-color="#d6effc"/><stop offset=".38" stop-color="#6998be"/>
+                <stop offset=".63" stop-color="#355983"/><stop offset=".85" stop-color="#789ec5"/>
+                <stop offset="1" stop-color="#173557"/>
+              </linearGradient>
+              <linearGradient id="rim" x2=".2" y2="1">
+                <stop stop-color="#f2fdff"/><stop offset="1" stop-color="#7ca7ce"/>
+              </linearGradient>
+              <radialGradient id="lens">
+                <stop stop-color="white"/><stop offset=".32" stop-color="#a5ffff"/>
+                <stop offset=".7" stop-color="#17c8ff"/><stop offset="1" stop-color="#0f66c3"/>
+              </radialGradient>
+            </defs>
+            <g stroke="#183b64" stroke-width="2.5" stroke-linejoin="round">
+              <path d="M18 57v12a82 24 0 0 0 164 0V57Z" fill="url(#metal)"/>
+              <path d="M8 40v19a92 26 0 0 0 184 0V40Z" fill="#1c3556"/>
+              <path d="M10 53a90 25 0 0 0 180 0" stroke="#65edff" stroke-width="4" fill="none"/>
+              <path d="M6 38v8a94 28 0 0 0 188 0v-8" fill="url(#metal)"/>
+              <ellipse cx="100" cy="38" rx="94" ry="29" fill="url(#rim)"/>
+              <path d="m31 19 20 9m118-9-20 9M19 52l29-7m133 7-29-7M79 67l4-13m38 13-4-13" fill="none"/>
+              <ellipse cx="100" cy="38" rx="65" ry="21" fill="#234266"/>
+              <ellipse cx="100" cy="38" rx="57" ry="17" fill="none" stroke="#82eaff" stroke-dasharray="14 4 4 4"/>
+              <ellipse cx="100" cy="38" rx="45" ry="14" fill="url(#metal)"/>
+              <ellipse cx="100" cy="38" rx="35" ry="10.5" fill="url(#lens)"/>
+              <path d="M24 61v11m8-8v11m136-11v11m8-14v11" stroke="#24415e" stroke-width="5"/>
+              <rect x="70" y="70" width="60" height="17" rx="4" fill="#122e52"/>
+              <path d="M79 79h21m7 0h5" stroke="#52eeff" stroke-width="4"/>
+              <circle cx="121" cy="79" r="2.5" fill="#ffd089" stroke="none"/>
+            </g>
+          </svg>
+        </button>
+        <div id="hologram" role="region" aria-label="Secret transmission" hidden>
+          <div class="holo-stage">
+            <div class="holo-rings" aria-hidden="true"><i></i></div>
+            <div class="holo-light" aria-hidden="true"></div>
+            <div class="holo-caption">
+              <svg aria-hidden="true"><use href="#wing-mark"/></svg>
+              <p>Secret transmission</p>
+            </div>
+            <p class="holo-intro">My real name is</p>
+            <div class="holo-name"><strong>Obi Wang</strong></div>
+          </div>
+          <button type="button" class="holo-close" aria-label="Close hologram" title="Close hologram (Esc)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg>
+          </button>
+        </div>
+      </div>
     </main>
 
+    <main id="main-content" class="container layout">
+      <!-- 修改 2：照片、姓名、学校和联系方式 -->
+      <aside class="profile" aria-labelledby="haoyu-wang">
+        <img class="portrait" src="assets/photo.jpg" alt="Portrait of Haoyu Wang" width="184" height="184" />
+        <div class="identity">
+          <h1 id="haoyu-wang">Haoyu Wang</h1>
+          <p>Ph.D. Student in Computer Science</p>
+          <p class="affiliation">
+            <img src="assets/penn-state-shield.svg" alt="" width="24" height="26" />
+            Penn State University
+          </p>
+        </div>
+        <div class="profile-links">
+          <a href="mailto:why18061297@gmail.com">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="2" y="5" width="20" height="14" rx="2" />
+              <path d="m3 6 9 7 9-7" />
+            </svg>
+            why18061297@gmail.com
+          </a>
+          <a href="https://scholar.google.com/citations?user=5UsbgVEAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener noreferrer">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="m2 9 10-5 10 5-10 5-10-5Zm4 2v5c3 3 9 3 12 0v-5m4-2v6" />
+            </svg>
+            Google Scholar
+          </a>
+          <a href="https://github.com/27OExpert" target="_blank" rel="noopener noreferrer">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M9 21.5V19c-4.6 1.4-4.5-2.4-6-3M15 21.5v-3.1a3.3 3.3 0 0 0-.9-2.5c3-.4 6.4-1.4 6.4-6.7a5.3 5.3 0 0 0-1.5-3.7 5 5 0 0 0-.1-3.5c-1.2-.2-3.4 1-4.1 1.5a14 14 0 0 0-5.6 0C8.4 3 6.3 1.8 5.1 2A5 5 0 0 0 5 5.5a5.3 5.3 0 0 0-1.5 3.7c0 5.3 3.4 6.3 6.4 6.7a3.3 3.3 0 0 0-.9 2.5V20" />
+            </svg>
+            GitHub
+          </a>
+        </div>
+      </aside>
+
+      <div class="content">
+        <!-- 修改 3：个人介绍与研究兴趣 -->
+        <section id="about" aria-labelledby="about-title">
+          <h2 id="about-title">About Me</h2>
+          <p>
+            I am pursuing my Ph.D. in Computer Science at the Pennsylvania State University, where I have been very fortunate to be advised by
+            <a href="https://pwu.netlify.app/">Prof. Pei Wu</a>.
+          </p>
+          <p>
+            Before joining Penn State, I completed a B.S. in Mathematics with a
+            minor in Computer Science and an M.E. in Computer Engineering at USTC,
+            where I was advised by Prof. Xue Chen.
+          </p>
+        </section>
+
+        <section id="research-interests" class="research-interests" aria-labelledby="research-interests-title">
+          <h2 id="research-interests-title">Research Interests</h2>
+          <dl>
+            <div>
+              <dt>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <ellipse cx="12" cy="12" rx="10" ry="4" />
+                  <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)" />
+                  <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(-60 12 12)" />
+                  <circle cx="12" cy="12" r="1" fill="currentColor" stroke="none" />
+                </svg>
+                Quantum Computing
+              </dt>
+              <dd>
+                Designing quantum algorithms with provable, unconditional quantum advantage, and advancing
+                their experimental demonstration and practical applications.
+              </dd>
+            </div>
+            <div>
+              <dt>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <rect x="9" y="2" width="6" height="6" rx="1" />
+                  <rect x="2" y="16" width="6" height="6" rx="1" />
+                  <rect x="16" y="16" width="6" height="6" rx="1" />
+                  <path d="M12 8v4M5 16v-4h14v4" />
+                </svg>
+                Computational Complexity
+              </dt>
+              <dd>
+                Characterizing the power and limits of fundamental computational models and the relationships
+                among them, with a focus on communication complexity and quantum complexity theory.
+              </dd>
+            </div>
+            <div>
+              <dt>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <rect x="5" y="5" width="14" height="14" rx="2" />
+                  <rect x="9" y="9" width="6" height="6" rx="1" />
+                  <path d="M9 2v3m6-3v3m-6 14v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3" />
+                </svg>
+                AI-Driven Scientific Discovery
+              </dt>
+              <dd>
+                Building efficient verifiers and AI-agent workflows for specific scientific problems,
+                leveraging AI scaling to discover designs beyond human reach. Particularly interested in AI-driven quantum design.
+              </dd>
+            </div>
+          </dl>
+          <p class="research-note">
+            I also have a side interest in exploring new approaches to conduct theoretical research in the age of AI
+            and addressing challenges in scholarly practice.
+          </p>
+        </section>
+
+        <section id="research" aria-labelledby="publications-title">
+          <div class="section-heading">
+            <h2 id="publications-title">Research</h2>
+            <div class="view-options" role="group" aria-label="Group publications" hidden>
+              <button type="button" data-view="topic" aria-pressed="true">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M3 5a1 1 0 0 1 1-1h6l3 3h7a1 1 0 0 1 1 1v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2ZM3 10h18" />
+                </svg>
+                By topic
+              </button>
+              <button type="button" data-view="time" aria-pressed="false">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="3" y="5" width="18" height="16" rx="2" />
+                  <path d="M3 10h18M7 3v4m10-4v4M7 14h2m3 0h2m-7 3h2" />
+                </svg>
+                By time
+              </button>
+            </div>
+          </div>
+
+          <div class="status-options" role="group" aria-label="Research categories" hidden>
+            <button type="button" data-filter="publication" aria-pressed="true">Publications</button>
+            <button type="button" data-filter="draft" aria-pressed="false">Working drafts</button>
+          </div>
+          <p class="publication-note">Authors are listed in alphabetical order unless otherwise stated.</p>
+          <p class="draft-note" hidden>These preliminary drafts were prepared with AI tools and extensively edited by hand. We are still refining the exposition.</p>
+          <p class="result-message" role="status"></p>
+
+          <!-- 修改 4：论文按主题填写。data-category 使用 publication 或 draft，时间视图按 datetime 倒序排列。 -->
+          <div id="by-topic">
+            <section data-group="quantum-algorithms" aria-labelledby="quantum-algorithms">
+              <h3 id="quantum-algorithms">Quantum Algorithms</h3>
+
+              <article class="publication" data-category="publication">
+                <p class="paper-meta">
+                  <span>Preprint</span>
+                  <time datetime="2026-06-03">Jun 2026</time>
+                </p>
+                <div class="paper-content">
+                  <h3 aria-level="4">Exponential Quantum Space Advantage for Approximating Max-kSAT in the Streaming Setting</h3>
+                  <p class="authors">
+                    <strong>Haoyu Wang</strong>, <a href="https://guangxu-yang.github.io/">Guangxu Yang</a>.
+                  </p>
+                  <div class="paper-resources">
+                    <p class="paper-links">
+                      <a href="assets/paper-quantum-streaming-maxksat.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
+                      <a href="assets/slides-quantum_streaming_maxksat.pdf" target="_blank" rel="noopener noreferrer">Slides</a>
+                      <a href="https://arxiv.org/abs/2606.05366" target="_blank" rel="noopener noreferrer">arXiv</a>
+                    </p>
+                    <details class="paper-summary">
+                      <summary>Summary</summary>
+                      <p>
+                        Designed a quantum streaming algorithm for Max-<i>k</i>SAT with an exponential quantum advantage
+                        in memory space.
+                        Together with prior work, this completes the classification of which Boolean Max-2CSPs admit
+                        an exponential quantum space advantage.
+                        Built an efficient linear-programming verifier and an AI agent to push the approximation ratio
+                        to 0.7426, close to 0.75, the best possible for an exponential advantage.
+                      </p>
+                    </details>
+                  </div>
+                  <ul class="paper-tags" aria-label="Topics">
+                    <li>Quantum Space Advantage</li>
+                    <li>Streaming Algorithm</li>
+                    <li>Max-kCSP</li>
+                  </ul>
+                </div>
+              </article>
+            </section>
+
+            <section data-group="quantum-advantage" aria-labelledby="quantum-advantage">
+              <h3 id="quantum-advantage">Quantum Advantage in Communication Complexity</h3>
+
+              <article class="publication" data-category="publication">
+                <p class="paper-meta">
+                  <span>Preprint</span>
+                  <time datetime="2026-09-30">Sep 2026</time>
+                </p>
+                <div class="paper-content">
+                  <h3 aria-level="4">Exponential Quantum Advantage in Number-on-Forehead Communication</h3>
+                  <p class="authors">
+                    <strong>Haoyu Wang</strong>, <a href="https://pwu.netlify.app/">Pei Wu</a>, <a href="https://guangxu-yang.github.io/">Guangxu Yang</a>.
+                  </p>
+                  <div class="paper-resources">
+                    <p class="paper-links">
+                      <a href="assets/paper-quantum-advantage-nof.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
+                      <a href="assets/slides-quantum-advantage-nof.html?v=8115e60#s1" target="_blank" rel="noopener noreferrer">Slides</a>
+                      <a href="https://arxiv.org/abs/2609.40273" target="_blank" rel="noopener noreferrer">arXiv</a>
+                    </p>
+                    <details class="paper-summary">
+                      <summary>Summary</summary>
+                      <p>
+                        Proved the first exponential quantum advantage in the general Number-on-Forehead model, the
+                        strongest classical model allowing overlapping inputs and arbitrary interaction. Resolved a 2008
+                        open problem posed by Gavinsky and Pudlák.
+                      </p>
+                    </details>
+                  </div>
+                  <ul class="paper-tags" aria-label="Topics">
+                    <li>Exponential Quantum Advantage</li>
+                    <li>Communication Complexity</li>
+                    <li>Number-On-Forehead Model</li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="publication" data-category="publication">
+                <p class="paper-meta">
+                  <span>MFCS</span>
+                  <time datetime="2026-04">Apr 2026</time>
+                </p>
+                <div class="paper-content">
+                  <h3 aria-level="4">Randomized and Quantum Lifting for One-Way Conservative NOF Model</h3>
+                  <p class="authors">
+                    <strong>Haoyu Wang</strong>, <a href="https://pwu.netlify.app/">Pei Wu</a>.
+                  </p>
+                  <div class="paper-resources">
+                    <p class="paper-links">
+                      <a href="assets/paper-one-way-conservative-nof.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
+                      <a href="assets/slides-randomized_and_quantum_liftings.pdf" target="_blank" rel="noopener noreferrer">Slides</a>
+                    </p>
+                    <details class="paper-summary">
+                      <summary>Summary</summary>
+                      <p>
+                        Built randomized and quantum lifting theorems that turn two-party lower bounds into multiparty
+                        ones in a restricted NOF model, yielding an exponential quantum-vs-classical separation.
+                      </p>
+                    </details>
+                  </div>
+                  <ul class="paper-tags" aria-label="Topics">
+                    <li>Exponential Quantum Advantage</li>
+                    <li>Communication Complexity</li>
+                    <li>Number-On-Forehead Model</li>
+                    <li>Lifting Theorem</li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="publication" data-category="draft" data-time-order="3" hidden>
+                <p class="paper-meta">
+                  <span>Draft</span>
+                  <time datetime="2026-12-14">Dec 2026</time>
+                </p>
+                <div class="paper-content">
+                  <h3 aria-level="4">Exponential Separation of One-Way Quantum and Interactive Classical Communication for Total Functions</h3>
+                  <p class="authors">
+                    <strong>Haoyu Wang</strong>, <a href="https://pwu.netlify.app/">Pei Wu</a>.
+                  </p>
+                  <div class="paper-resources">
+                    <p class="paper-links">
+                      <a href="assets/draft-one-way-quantum-vs-interactive-classical.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
+                      <a href="https://hexagonmath.org/2612.01869v1" target="_blank" rel="noopener noreferrer">Hexagon</a>
+                    </p>
+                  </div>
+                  <ul class="paper-tags" aria-label="Topics">
+                    <li>Exponential Quantum Advantage</li>
+                    <li>Communication Complexity</li>
+                    <li>One-Way vs Interactive</li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="publication" data-category="draft" data-time-order="2" hidden>
+                <p class="paper-meta">
+                  <span>Draft</span>
+                  <time datetime="2026-12-13">Dec 2026</time>
+                </p>
+                <div class="paper-content">
+                  <h3 aria-level="4">Exponential Separation between Entanglement-Assisted One-Way and Unassisted Interactive Quantum Communication</h3>
+                  <p class="authors">
+                    <strong>Haoyu Wang</strong>, <a href="https://pwu.netlify.app/">Pei Wu</a>.
+                  </p>
+                  <div class="paper-resources">
+                    <p class="paper-links">
+                      <a href="assets/draft-entanglement-assisted-one-way.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
+                      <a href="https://hexagonmath.org/2612.01792v1" target="_blank" rel="noopener noreferrer">Hexagon</a>
+                    </p>
+                  </div>
+                  <ul class="paper-tags" aria-label="Topics">
+                    <li>Exponential Separation</li>
+                    <li>Quantum Communication Complexity</li>
+                    <li>Prior Entanglement</li>
+                  </ul>
+                </div>
+              </article>
+            </section>
+
+            <section data-group="classical" aria-labelledby="classical">
+              <h3 id="classical">Communication Complexity</h3>
+
+              <article class="publication" data-category="publication">
+                <p class="paper-meta">
+                  <span>Preprint</span>
+                  <time datetime="2026-09-17">Sep 2026</time>
+                </p>
+                <div class="paper-content">
+                  <h3 aria-level="4">Efficient Randomized Communication Without Large Monochromatic Rectangles</h3>
+                  <p class="authors">
+                    <strong>Haoyu Wang</strong>, <a href="https://pwu.netlify.app/">Pei Wu</a>.
+                  </p>
+                  <div class="paper-resources">
+                    <p class="paper-links">
+                      <a href="assets/paper-monochromatic-rectangles.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
+                      <a href="assets/slides-monochromatic-rectangles.html?v=8115e60#s1" target="_blank" rel="noopener noreferrer">Slides</a>
+                      <a href="https://eccc.weizmann.ac.il/report/2026/190/" target="_blank" rel="noopener noreferrer">ECCC</a>
+                    </p>
+                    <details class="paper-summary">
+                      <summary>Summary</summary>
+                      <p>Separated randomized from deterministic communication even with arbitrary NP oracles.</p>
+                    </details>
+                  </div>
+                  <ul class="paper-tags" aria-label="Topics">
+                    <li>Communication Complexity</li>
+                    <li>Randomized vs Non-deterministic</li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="publication" data-category="publication">
+                <p class="paper-meta">
+                  <span>Preprint</span>
+                  <time datetime="2026-09-17">Sep 2026</time>
+                </p>
+                <div class="paper-content">
+                  <h3 aria-level="4">An Explicit and Optimal Separation of BPP from NP in Number-on-Forehead Communication Complexity</h3>
+                  <p class="authors">
+                    <strong>Haoyu Wang</strong>, <a href="https://kobe-yimeng-wang.github.io/">Yimeng Wang</a>, <a href="https://pwu.netlify.app/">Pei Wu</a>.
+                  </p>
+                  <div class="paper-resources">
+                    <p class="paper-links">
+                      <a href="assets/paper-bpp-vs-np-nof.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
+                      <a href="https://eccc.weizmann.ac.il/report/2026/187/" target="_blank" rel="noopener noreferrer">ECCC</a>
+                    </p>
+                    <details class="paper-summary">
+                      <summary>Summary</summary>
+                      <p>
+                        Gave an optimal separation of randomized from nondeterministic communication for any fixed
+                        number of players in the NOF model. Before, strong explicit separations were known only for the three-player case.
+                      </p>
+                    </details>
+                  </div>
+                  <ul class="paper-tags" aria-label="Topics">
+                    <li>Communication Complexity</li>
+                    <li>Randomized vs Non-deterministic</li>
+                    <li>Number-On-Forehead Model</li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="publication" data-category="draft" data-time-order="1" hidden>
+                <p class="paper-meta">
+                  <span>Draft</span>
+                  <time datetime="2026-12-14">Dec 2026</time>
+                </p>
+                <div class="paper-content">
+                  <h3 aria-level="4">Constant Margin, Small Monochromatic Rectangles, and Polynomial Sign-Rank</h3>
+                  <p class="authors">
+                    <strong>Haoyu Wang</strong>, <a href="https://pwu.netlify.app/">Pei Wu</a>.
+                  </p>
+                  <div class="paper-resources">
+                    <p class="paper-links">
+                      <a href="assets/draft-constant-margin-sign-rank.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
+                      <a href="https://hexagonmath.org/2612.02190v1" target="_blank" rel="noopener noreferrer">Hexagon</a>
+                    </p>
+                  </div>
+                  <ul class="paper-tags" aria-label="Topics">
+                    <li>Communication Complexity</li>
+                    <li>Margin Complexity</li>
+                    <li>Monochromatic Rectangles</li>
+                    <li>Sign-Rank</li>
+                  </ul>
+                </div>
+              </article>
+            </section>
+          </div>
+          <div id="by-time" hidden></div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="container">
+      <span>&copy; Haoyu Wang</span>
+      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </footer>
   </body>
 </html>

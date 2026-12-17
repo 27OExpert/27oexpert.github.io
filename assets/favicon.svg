@@ -1,15 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
-  <title>Mandalorian · Orbit</title>
-  <g transform="rotate(-31 50 50)" stroke="#2864ad" stroke-width="3.8">
-    <ellipse cx="50" cy="50" rx="53" ry="15"/>
-  </g>
+  <title>Mandalorian Helmet</title>
   <path fill="#eef7ff" d="M20 46C20 23 30 12 50 12s30 11 30 34v29L56 87H44L20 75Z"/>
   <path fill="#21588f" d="M22 40Q23 16 45 13l1 22h8l1-22q22 3 23 27ZM48 12h4v20h-4Z"/>
   <path fill="#205993" d="M18 44h64v15h-4v15L56 85l.6-25L73 53v-4H27v4l16.4 7L44 85 22 74V59h-4Z"/>
   <path fill="#eef7ff" d="m26 57 10 11 3 10-5-3-2-7Zm48 0L64 68l-3 10 5-3 2-7Z"/>
-  <g transform="rotate(-31 50 50)">
-    <path d="M6 58c17 9 71 9 88 0" stroke="#fff" stroke-width="8"/>
-    <path d="M-3 50c0 20 106 20 106 0" stroke="#2864ad" stroke-width="3.8"/>
-    <circle fill="#23588f" stroke="white" stroke-width="2" cx="85" cy="61" r="6.3"/>
-  </g>
 </svg>
